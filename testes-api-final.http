@@ -1,0 +1,28 @@
+### TESTE 1 - Criação com sucesso (201)
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+  "nome": "João da Silva",
+  "email": "joao@email.com"
+}
+
+###
+
+### TESTE 2 - Falha na criação sem e-mail (400)
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+  "nome": "Maria da Silva"
+}
+
+###
+
+### TESTE 3 - Listagem geral (200)
+GET http://localhost:3000/usuarios
+
+###
+
+### TESTE 4 - Busca de usuário inexistente (404)
+GET http://localhost:3000/usuarios/999
